@@ -33,16 +33,21 @@ body {
 }
 
 section {
-    padding: var(--espacamento) 4%;
+    padding: var(--espacamento) 5%;
 }
 
 h2 {
     color: var(--vermelho);
     margin-bottom: 1rem;
+    text-align: center;
 }
 
 p {
     margin-bottom: 0.7rem;
+}
+
+a {
+    transition: var(--transicao);
 }
 
 /* MENU */
@@ -56,27 +61,32 @@ header {
 nav {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 2.5rem;
     padding: 1.25rem;
+}
 
-    a {
-        color: var(--branco);
-        text-decoration: none;
-        font-size: 1rem;
-        font-weight: 600;
-        transition: var(--transicao);
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    list-style: none;
+}
 
-        &:hover {
-            color: var(--vermelho);
-            transform: translateY(-2px);
-        }
+.menu a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+}
 
-        &:focus-visible {
-            outline: 2px solid var(--vermelho);
-            outline-offset: 5px;
-        }
-    }
+.menu a:hover {
+    color: var(--vermelho);
+    transform: translateY(-2px);
+}
+
+.menu a:focus-visible {
+    outline: 2px solid var(--vermelho);
+    outline-offset: 5px;
 }
 
 /* INÍCIO */
@@ -88,23 +98,39 @@ nav {
     padding: 2.5rem;
 
     background:
-        linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.75)),
+        linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.8)),
         url("imagens/fachada.jpg") center/cover;
+}
 
-    div {
-        width: 55%;
-        text-align: center;
-    }
+.inicio-conteudo {
+    width: 55%;
+    text-align: center;
+}
 
-    h1 {
-        font-size: clamp(1.8rem, 3vw, 2.5rem);
-        margin-bottom: 1rem;
-    }
+.inicio-conteudo h1 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin-bottom: 1rem;
+}
 
-    p {
-        font-size: 1.1rem;
-        color: var(--cinza);
-    }
+.inicio-conteudo p {
+    font-size: 1.1rem;
+    color: var(--cinza);
+}
+
+.botao-destaque {
+    display: inline-block;
+    background: var(--vermelho);
+    color: var(--branco);
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+.botao-destaque:hover {
+    background: var(--vermelho-escuro);
+    transform: translateY(-3px);
 }
 
 /* SOBRE NÓS */
@@ -113,212 +139,146 @@ nav {
     grid-template-columns: 1fr 1fr;
     gap: 2rem;
     align-items: center;
-
-    img {
-        width: 48%;
-        height: 10rem;
-        object-fit: cover;
-        border-radius: 0.5rem;
-        box-shadow: 0 4px 12px #0008;
-        transition: var(--transicao);
-
-        &:hover {
-            transform: scale(1.04);
-        }
-    }
-
-    img:nth-child(2) {
-        border: 2px solid var(--vermelho);
-    }
 }
 
-/* CONTATO */
-#contato {
+.sobre-texto h2 {
+    text-align: left;
+}
+
+.sobre-texto p {
+    color: var(--cinza);
+}
+
+.sobre-imagens {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.sobre-imagens img {
+    width: 50%;
+    height: 13rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px #0008;
+    transition: var(--transicao);
+}
+
+.sobre-imagens img:hover {
+    transform: scale(1.04);
+}
+
+.sobre-imagens img:nth-child(2) {
+    border: 2px solid var(--vermelho);
+}
+
+/* MARCAS PARCEIRAS */
+#marcas {
+    padding: 2rem;
+    background: #0c0c0c;
+    overflow: hidden;
+}
+
+#marcas h2::after {
+    content: "";
     display: block;
-    background: var(--fundo-card);
+    width: 4rem;
+    height: 3px;
+    margin: 0.5rem auto;
+    background: var(--vermelho);
 }
 
-#contato > h2 {
-    text-align: center;
-    margin-bottom: 2rem;
-}
-
-.contato-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+.carrossel-marcas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 1.5rem;
 }
 
-.contato-card {
-    background: #222;
-    padding: 1.5rem;
-    border-radius: 0.7rem;
-    border: 1px solid #333;
+.marca {
+    min-width: 9.4rem;
+    text-align: center;
+}
+
+.marca img {
+    width: 9.4rem;
+    height: 9.4rem;
+    object-fit: contain;
+    background: var(--branco);
+    border-radius: 50%;
+    padding: 0.6rem;
     transition: var(--transicao);
-
-    h3 {
-        color: var(--branco);
-        margin-bottom: 1rem;
-        border-left: 3px solid var(--vermelho);
-        padding-left: 0.7rem;
-    }
-
-    &:hover {
-        border-color: var(--vermelho);
-        transform: translateY(-3px);
-    }
-
-    a {
-        display: block;
-        color: var(--cinza);
-        margin-top: 0.5rem;
-        text-decoration: none;
-
-        &:hover {
-            color: var(--vermelho);
-        }
-    }
-
-    ul {
-        list-style: none;
-    }
-
-    li {
-        margin-bottom: 0.8rem;
-    }
-
-    iframe {
-        width: 100%;
-        height: 12rem;
-        border: 0;
-        border-radius: 0.5rem;
-    }
 }
 
-/* RODAPÉ */
-.rodape {
-    background: linear-gradient(135deg, #080808, #1c1c1c);
-    border-top: 3px solid var(--vermelho);
-    padding: 2.5rem 5% 1rem;
+.marca img:hover {
+    transform: scale(1.08);
 }
 
-.rodape-conteudo {
-    display: flex;
-    justify-content: space-between;
-    gap: 2rem;
-    padding-bottom: 2rem;
-
-    h2 {
-        color: var(--branco);
-        font-size: 1.5rem;
-
-        span {
-            color: var(--vermelho);
-        }
-    }
-
-    h3 {
-        color: var(--vermelho);
-        margin-bottom: 0.8rem;
-    }
-
-    p {
-        color: var(--cinza);
-    }
+.marca p {
+    margin-top: 0.6rem;
+    font-weight: 700;
 }
 
-.rodape-links {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-
-    a {
-        color: var(--cinza);
-        text-decoration: none;
-        transition: var(--transicao);
-
-        &:hover {
-            color: var(--vermelho);
-        }
-    }
-}
-
-.rodape-final {
-    border-top: 1px solid #444;
-    padding-top: 1rem;
-    text-align: center;
-
-    p {
-        color: #888;
-        font-size: 0.8rem;
-    }
-}
-
-
-/* ORÇAMENTO */
-#orcamento {
-    display: block;
-    background: #151515;
-}
-
-#orcamento > h2,
-.orcamento-intro {
-    text-align: center;
+/* COMO FUNCIONA */
+#como-funciona {
+    background: var(--fundo-card);
 }
 
 .orcamento-intro {
     color: var(--cinza);
+    text-align: center;
     margin-bottom: 2rem;
 }
 
-.orcamento-container {
+.etapas-container {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 2rem;
-    max-width: 1100px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+    max-width: 1200px;
     margin: auto;
 }
 
-.orcamento-info,
-.orcamento-formulario {
-    background: #222;
-    padding: 2rem;
-    border-radius: 1rem;
-    border: 1px solid #383838;
-}
-
-.orcamento-container h3 {
-    color: var(--branco);
-    margin-bottom: 1rem;
-}
-
-.orcamento-info > p,
-.orcamento-formulario > p {
-    color: var(--cinza);
-    margin-bottom: 1.5rem;
-}
-
 .etapa {
-    display: flex;
-    gap: 1rem;
-    margin: 1.5rem 0;
-    align-items: flex-start;
+    background: #222;
+    padding: 1.5rem;
+    border: 1px solid #383838;
+    border-radius: 0.8rem;
+    transition: var(--transicao);
+}
+
+.etapa:hover {
+    border-color: var(--vermelho);
+    transform: translateY(-5px);
 }
 
 .etapa span {
     color: var(--vermelho);
-    font-size: 1.3rem;
-    font-weight: bold;
+    font-size: 1.8rem;
+    font-weight: 800;
 }
 
-.etapa h4 {
-    color: white;
-    margin-bottom: 0.3rem;
+.etapa h3 {
+    color: var(--branco);
+    margin: 0.7rem 0;
 }
 
 .etapa p {
     color: var(--cinza);
     font-size: 0.9rem;
+}
+
+/* ORÇAMENTO */
+#orcamento {
+    background: #151515;
+}
+
+.orcamento-formulario {
+    background: #222;
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid #383838;
+    max-width: 900px;
+    margin: auto;
 }
 
 .campos-formulario {
@@ -338,7 +298,7 @@ nav {
 }
 
 .campos-formulario label {
-    color: white;
+    color: var(--branco);
     font-size: 0.9rem;
 }
 
@@ -347,7 +307,7 @@ nav {
     width: 100%;
     padding: 0.8rem;
     background: #151515;
-    color: white;
+    color: var(--branco);
     border: 1px solid #444;
     border-radius: 0.5rem;
     font: inherit;
@@ -381,7 +341,7 @@ nav {
     width: 100%;
     padding: 1rem;
     background: var(--vermelho);
-    color: white;
+    color: var(--branco);
     border: none;
     border-radius: 0.5rem;
     font-weight: bold;
@@ -390,38 +350,158 @@ nav {
 }
 
 .orcamento-formulario button:hover {
-    background: #a90000;
+    background: var(--vermelho-escuro);
     transform: translateY(-2px);
 }
 
+/* RODAPÉ */
+.rodape {
+    background: linear-gradient(135deg, #080808, #1c1c1c);
+    border-top: 3px solid var(--vermelho);
+    padding: 2.5rem 5% 1rem;
+}
+
+.rodape-conteudo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding-bottom: 2rem;
+}
+
+.rodape-conteudo h2 {
+    color: var(--branco);
+    font-size: 1.5rem;
+    text-align: left;
+}
+
+.rodape-conteudo h2 span {
+    color: var(--vermelho);
+}
+
+.rodape-conteudo h3 {
+    color: var(--vermelho);
+    margin-bottom: 0.8rem;
+}
+
+.rodape-conteudo p,
+.rodape-conteudo address {
+    color: var(--cinza);
+    font-size: 0.9rem;
+    font-style: normal;
+}
+
+.rodape-links,
+.rodape-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.rodape-links a,
+.rodape-contato a,
+.rodape-horario a {
+    color: var(--cinza);
+    text-decoration: none;
+}
+
+.rodape-links a:hover,
+.rodape-contato a:hover,
+.rodape-horario a:hover {
+    color: var(--vermelho);
+}
+
+.rodape-contato p {
+    margin-bottom: 0.3rem;
+}
+
+.rodape-horario iframe {
+    width: 100%;
+    height: 12rem;
+    border: 0;
+    border-radius: 0.5rem;
+    margin: 0.8rem 0;
+}
+
+.rodape-final {
+    border-top: 1px solid #444;
+    padding-top: 1rem;
+    text-align: center;
+}
+
+.rodape-final p {
+    color: #888;
+    font-size: 0.8rem;
+}
+
 /* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    .rodape-conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .etapas-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
-    nav {
+    .menu {
         gap: 1rem;
     }
 
     #inicio {
         min-height: 75vh;
         justify-content: center;
-
-        div {
-            width: 100%;
-        }
     }
 
-    #sobre img {
-        width: 48%;
+    .inicio-conteudo {
+        width: 100%;
+    }
+
+    #sobre {
+        grid-template-columns: 1fr;
     }
 
     .contato-grid {
         grid-template-columns: 1fr;
     }
+}
 
-    .rodape-conteudo {
-        flex-direction: column;
+@media (max-width: 600px) {
+    section {
+        padding: 1.5rem 5%;
     }
 
-    .orcamento-container {
+    nav {
+        padding: 1rem 0.5rem;
+    }
+
+    .menu {
+        gap: 0.6rem 1rem;
+    }
+
+    .menu a {
+        font-size: 0.75rem;
+    }
+
+    #inicio {
+        padding: 1.5rem;
+    }
+
+    .sobre-imagens img {
+        height: 10rem;
+    }
+
+    .marca {
+        min-width: 7.5rem;
+    }
+
+    .marca img {
+        width: 7.5rem;
+        height: 7.5rem;
+    }
+
+    .etapas-container {
         grid-template-columns: 1fr;
     }
 
@@ -432,75 +512,23 @@ nav {
     .campos-formulario .campo-completo {
         grid-column: auto;
     }
-}
 
-@media (max-width: 600px) {
-    section {
-        padding: 1.5rem 5%;
-    }
-
-    nav {
-        gap: 0.8rem;
-
-        a {
-            font-size: 0.8rem;
-        }
-    }
-
-    #inicio {
-        padding: 1.5rem;
-    }
-
-    .marca {
-        min-width: 7.5rem;
-
-        img {
-            width: 7.5rem;
-            height: 7.5rem;
-        }
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
     }
 }
 
-.meuSwiper {
-    max-width: 850px;
-    margin: auto;
-    padding: 15px 0;
-}
+/* ACESSIBILIDADE: REDUZIR ANIMAÇÕES */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-.swiper-slide {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.swiper-slide img {
-    width: 115px;
-    height: 115px;
-
-    border-radius: 50%;
-    background: white;
-
-    object-fit: contain;
-    padding: 15px;
-
-    transition: 0.3s;
-}
-
-.swiper-slide img:hover {
-    transform: scale(1.1);
-}
-
-#marcas {
-    width: 100%;
-    padding: 40px 8%;
-    text-align: center;
-    background: #111;
-}
-
-#marcas h2 {
-    width: 100%;
-    text-align: center;
-    color: #e60000;
-    margin: 0 auto 30px auto;
-    display: block;
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }

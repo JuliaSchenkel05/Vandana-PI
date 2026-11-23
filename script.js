@@ -1,30 +1,94 @@
-const swiper = new Swiper(".meuSwiper", {
 
-    slidesPerView: 4,
-    spaceBetween: 10,
+// Selecionar o formulário e a mensagem de status
+const formulario = document.getElementById("formulario-orcamento");
+const statusRascunho = document.getElementById("status-rascunho");
 
-    loop: true,
+// Chave utilizada para guardar os dados no navegador
+const chave = "rascunhoOrcamentoVandana";
 
-    autoplay: {
-        delay: 2000,
-        disableOnInteraction: false,
-    },
+// SALVAR OS DADOS
+function salvarRascunho() {
 
-    breakpoints: {
-        320: {
-            slidesPerView: 2,
-            spaceBetween: 10
-        },
+    const dados = {};
 
-        768: {
-            slidesPerView: 3,
-            spaceBetween: 15
-        },
+    const campos = formulario.querySelectorAll(
+        "input[name], textarea[name], select[name]"
+    );
 
-        1024: {
-            slidesPerView: 4,
-            spaceBetween: 15
+    campos.forEach(campo => {
+
+        if (campo.type === "checkbox") {
+            dados[campo.name] = campo.checked;
+        } else {
+            dados[campo.name] = campo.value;
         }
+
+    });
+
+    localStorage.setItem(chave, JSON.stringify(dados));
+
+    statusRascunho.textContent =
+        "Rascunho salvo automaticamente!";
+}
+
+// RECUPERAR OS DADOS
+function recuperarRascunho() {
+
+    const dadosSalvos = localStorage.getItem(chave);
+
+    if (!dadosSalvos) return;
+
+    try {
+
+        const dados = JSON.parse(dadosSalvos);
+
+        Object.keys(dados).forEach(nome => {
+
+            const campo = formulario.querySelector(
+                `[name="${nome}"]`
+            );
+
+            if (!campo) return;
+
+            if (campo.type === "checkbox") {
+                campo.checked = dados[nome];
+            } else {
+                campo.value = dados[nome];
+            }
+
+        });
+
+        statusRascunho.textContent =
+            "Encontramos seu orçamento anterior e recuperamos os dados!";
+
+    } catch (erro) {
+
+        statusRascunho.textContent =
+            "Não foi possível recuperar o rascunho.";
+
+    }
+}
+
+// DETECTAR ALTERAÇÕES NOS CAMPOS
+formulario.addEventListener("input", salvarRascunho);
+
+formulario.addEventListener("change", salvarRascunho);
+
+// VALIDAR O ENVIO DO FORMULÁRIO
+formulario.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!formulario.checkValidity()) {
+        formulario.reportValidity();
+        return;
     }
 
+    statusRascunho.textContent =
+        "Formulário preenchido corretamente! " +
+        "A solicitação ainda precisa ser conectada ao sistema de envio.";
+
 });
+
+// RECUPERAR OS DADOS AO ABRIR A PÁGINA
+recuperarRascunho();

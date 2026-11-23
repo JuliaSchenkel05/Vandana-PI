@@ -1,34 +1,43 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
-    <title>Vandana Moto Peças</title>
+    <meta name="description" content="Conheça a Vandana Moto Peças. Há mais de duas décadas oferecendo peças e acessórios para motocicletas em Erechim - RS.">
+    <meta name="author" content="Vandana Moto Peças">
+    <meta name="theme-color" content="#111111">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <title>Vandana Moto Peças | Erechim - RS</title>
 </head>
 
 <body>
+
     <header>
-
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre nós</a>
-            <a href="#contato">Contato</a>
-            <a href="#orcamento">Faça seu orçamento</a>
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#marcas">Marcas parceiras</a></li>
+                <li><a href="#como-funciona">Como funciona</a></li>
+                <li><a href="#orcamento">Faça seu orçamento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
         </nav>
-
     </header>
+
     <main>
+
+        <!-- INÍCIO -->
         <section id="inicio">
-            <div>
-                <h1>
-                    São duas décadas de história,
-                    confiança e parceria
-                </h1>
+            <div class="inicio-conteudo">
+                <h1>São duas décadas de história, confiança e parceria</h1>
+
                 <p>
                     Mais do que vender peças e acessórios,
                     temos orgulho de fazer parte da jornada
@@ -36,272 +45,342 @@ href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
                     amigos e parceiros que caminham conosco
                     todos os dias.
                 </p>
+
+                <a class="botao-destaque" href="#orcamento">Faça seu orçamento</a>
             </div>
         </section>
 
+        <!-- SOBRE NÓS -->
         <section id="sobre">
 
-            <div>
+            <div class="sobre-texto">
                 <h2>Sobre nós</h2>
+
                 <p>
                     Fundada pela família Soccol em 2000,
                     a Vandana Moto Peças começou em uma
                     pequena loja próxima à Escola Marista,
                     em Erechim.
                 </p>
+
                 <p>
                     Com muito trabalho e dedicação,
                     a empresa cresceu, expandiu sua estrutura
                     e passou a atuar no varejo e atacado.
                 </p>
+
                 <p>
                     Hoje, localizada no Centro de Erechim,
                     a Vandana segue construindo sua história
                     ao lado de clientes e parceiros.
                 </p>
+
                 <p>
-                    20 anos de história, confiança e paixão
-                    por motocicletas.
+                    Mais de duas décadas de história,
+                    confiança e paixão por motocicletas.
                 </p>
             </div>
-            <div>
-                <img src="imagens/historia.jpg" alt="História da Vandana Moto Peças">
-                <img src="imagens/imagemcordao.jpg" alt="Cordão de chave">
+
+            <div class="sobre-imagens">
+                <img src="imagens/historia.jpg"
+                    alt="Fotografia que representa a história da Vandana Moto Peças">
+
+                <img src="imagens/imagemcordao.jpg"
+                    alt="Cordão personalizado da Vandana Moto Peças">
+            </div>
+
+        </section>
+
+        <!-- MARCAS PARCEIRAS -->
+        <section id="marcas">
+
+            <h2>Marcas parceiras</h2>
+
+            <div class="carrossel-marcas">
+
+                <div class="marca">
+                    <img src="imagens/motul.jpg" alt="Logotipo da Motul">
+                    <p>MOTUL</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/circuit.jpg" alt="Logotipo da Circuit">
+                    <p>CIRCUIT</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/wgk.jpg" alt="Logotipo da WGK">
+                    <p>WGK</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/ls2.jpg" alt="Logotipo da LS2">
+                    <p>LS2</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/norisk.jpg" alt="Logotipo da Norisk">
+                    <p>NORISK</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/ims.jpg" alt="Logotipo da IMS">
+                    <p>IMS</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/asx.jpg" alt="Logotipo da ASX">
+                    <p>ASX</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/ebf.jpg" alt="Logotipo da EBF">
+                    <p>EBF</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/kenda.jpg" alt="Logotipo da Kenda">
+                    <p>KENDA</p>
+                </div>
+
+                <div class="marca">
+                    <img src="imagens/borilli.jpg" alt="Logotipo da Borilli">
+                    <p>BORILLI</p>
+                </div>
+
             </div>
         </section>
 
-       
-<section id="contato">
-    <h2>Entre em contato</h2>
+        <!-- COMO FUNCIONA -->
+        <section id="como-funciona">
 
-    <div class="contato-grid">
+            <h2>Como funciona o orçamento?</h2>
 
-        <div class="contato-card">
-            <h3>Contato</h3>
-            <ul>
-                <li>Telefone: <a href="tel:+555438617400">(54) 3861-7400</a></li>
-                <li>WhatsApp: <a href="https://wa.me/5554996903070">(54) 99690-3070</a></li>
-                <li>E-mail: <a href="mailto:email@vandana.com.br">email@vandana.com.br</a></li>
-            </ul>
-        </div>
-
-        <div class="contato-card">
-            <h3>Redes sociais</h3>
-            <a href="#">Instagram</a>
-            <a href="#">Facebook</a>
-        </div>
-
-        <div class="contato-card">
-            <h3>Horário de atendimento</h3>
-            <p>Segunda a sexta</p>
-            <p>08:10 às 11:55 | 13:30 às 18:10</p>
-            <p>Sábado: 08:10 às 11:55</p>
-        </div>
-
-        <div class="contato-card">
-            <h3>Endereço</h3>
-            <p>Erechim - RS</p>
-            <iframe
-                src="https://www.google.com/maps?q=Vandana+Moto+Peças,+Erechim,+RS&output=embed"
-                loading="lazy"
-                title="Localização da Vandana Moto Peças">
-            </iframe>
-            <a href="https://www.google.com/maps/search/?api=1&query=Vandana+Moto+Peças,+Erechim,+RS"
-            target="_blank" rel="noopener">
-                Ver no Google Maps
-            </a>
-        </div>
-
-    </div>
-</section>
-
-<section id="orcamento">
-
-    <h2>Faça seu orçamento</h2>
-    <p class="orcamento-intro">
-        Encontre as peças que você precisa para sua motocicleta.
-        Preencha seus dados e nossa equipe entrará em contato!
-    </p>
-
-    <div class="orcamento-container">
-
-        <!-- Como funciona -->
-        <div class="orcamento-info">
-            <h3>Como funciona?</h3>
-            <p>Solicitar seu orçamento é simples:</p>
-
-            <div class="etapa">
-                <span>01</span>
-                <div>
-                    <h4>Informe seus dados</h4>
-                    <p>Preencha seu nome e contato.</p>
-                </div>
-            </div>
-
-            <div class="etapa">
-                <span>02</span>
-                <div>
-                    <h4>Informe o que precisa</h4>
-                    <p>Descreva as peças e os detalhes da sua moto.</p>
-                </div>
-            </div>
-
-            <div class="etapa">
-                <span>03</span>
-                <div>
-                    <h4>Envie sua solicitação</h4>
-                    <p>Nossa equipe analisará seu pedido e entrará em contato.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Formulário -->
-        <div class="orcamento-formulario">
-            <h3>Solicite seu orçamento</h3>
-            <p>Preencha os campos abaixo:</p>
-
-            <form>
-                <div class="campos-formulario">
-
-                    <div>
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" name="nome"
-                            placeholder="Seu nome completo" required>
-                    </div>
-
-                    <div>
-                        <label for="whatsapp">WhatsApp</label>
-                        <input type="tel" id="whatsapp" name="whatsapp"
-                            placeholder="(54) 99999-9999" required>
-                    </div>
-
-                    <div>
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email"
-                            placeholder="seuemail@email.com">
-                    </div>
-
-                    <div>
-                        <label for="moto">Modelo e ano da moto</label>
-                        <input type="text" id="moto" name="moto"
-                            placeholder="Ex.: Honda CG 160 - 2022">
-                    </div>
-
-                    <div class="campo-completo">
-                        <label for="peca">O que você precisa?</label>
-                        <input type="text" id="peca" name="peca"
-                            placeholder="Ex.: Pneu, capacete, óleo...">
-                    </div>
-
-                    <div class="campo-completo">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea id="mensagem" name="mensagem"
-                            placeholder="Conte mais detalhes sobre sua solicitação..."></textarea>
-                    </div>
-
-                </div>
-
-                <label class="confirmacao">
-                    <input type="checkbox" required>
-                    Confirmo que os dados estão corretos.
-                </label>
-
-                <button type="submit">Solicitar orçamento</button>
-            </form>
-        </div>
-
-    </div>
-</section>
-
-    <section id="marcas">
-
-    <h2>Nossas marcas parceiras</h2>
-
-    <div class="swiper meuSwiper">
-
-        <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-                <img src="imagens/asx.jpg" alt="Marca 1">
-            </div>
-
-            <div class="swiper-slide">
-                <img src="imagens/borilli.jpg" alt="Marca 2">
-            </div>
-
-            <div class="swiper-slide">
-                <img src="imagens/circuit.jpg" alt="Marca 3">
-            </div>
-
-            <div class="swiper-slide">
-                <img src="imagens/ebf.jpg" alt="Marca 4">
-            </div>
-
-            <div class="swiper-slide">
-                <img src="imagens/ims.jpg" alt="Marca 5">
-            </div>
-
-             <div class="swiper-slide">
-                <img src="imagens/kenda.jpg" alt="Marca 5">
-            </div>
-
-             <div class="swiper-slide">
-                <img src="imagens/ls2.jpg" alt="Marca 5">
-            </div>
-
-             <div class="swiper-slide">
-                <img src="imagens/motul.jpg" alt="Marca 5">
-            </div>
-             <div class="swiper-slide">
-                <img src="imagens/norisk.jpg" alt="Marca 5">
-            </div>
-
-             <div class="swiper-slide">
-                <img src="imagens/wgk.jpg" alt="Marca 5">
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-        </div>
-    </section>
-
-    
-<footer class="rodape">
-    <div class="rodape-conteudo">
-
-        <div>
-            <h2>VANDANA <span>MOTO PEÇAS</span></h2>
-            <p>
-                Mais de duas décadas de história,
-                confiança e parceria.
+            <p class="orcamento-intro">
+                Solicitar seu orçamento é simples!
+                Confira as etapas e envie sua solicitação.
             </p>
+
+            <div class="etapas-container">
+
+                <article class="etapa">
+                    <span>01</span>
+                    <h3>Informe seus dados</h3>
+                    <p>
+                        Identifique-se preenchendo seu nome
+                        e suas informações de contato.
+                    </p>
+                </article>
+
+                <article class="etapa">
+                    <span>02</span>
+                    <h3>Identifique sua motocicleta</h3>
+                    <p>
+                        Informe o modelo e o ano da sua moto
+                        para facilitar a identificação das peças.
+                    </p>
+                </article>
+
+                <article class="etapa">
+                    <span>03</span>
+                    <h3>Descreva o que precisa</h3>
+                    <p>
+                        Informe quais peças ou acessórios
+                        procura e acrescente os detalhes necessários.
+                    </p>
+                </article>
+
+                <article class="etapa">
+                    <span>04</span>
+                    <h3>Aguarde nosso contato</h3>
+                    <p>
+                        Nossa equipe analisará sua solicitação
+                        e entrará em contato com você.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- FORMULÁRIO DE ORÇAMENTO -->
+        <section id="orcamento">
+
+            <h2>Solicite seu orçamento</h2>
+
+            <p class="orcamento-intro">
+                Preencha o formulário abaixo com as informações
+                da sua motocicleta e os produtos que procura.
+            </p>
+
+            <div class="orcamento-formulario">
+
+                <form id="formulario-orcamento">
+
+                    <div class="campos-formulario">
+
+                        <div>
+                            <label for="nome">Nome completo</label>
+                            <input
+                                type="text"
+                                id="nome"
+                                name="nome"
+                                placeholder="Digite seu nome"
+                                minlength="3"
+                                required>
+                        </div>
+
+                        <div>
+                            <label for="whatsapp">WhatsApp</label>
+                            <input
+                                type="tel"
+                                id="whatsapp"
+                                name="whatsapp"
+                                placeholder="(54) 99999-9999"
+                                pattern="\(?[0-9]{2}\)?\s?9?[0-9]{4}-?[0-9]{4}"
+                                title="Informe um telefone com DDD. Exemplo: (54) 99999-9999"
+                                required>
+                        </div>
+
+                        <div>
+                            <label for="email">E-mail</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="seuemail@email.com">
+                        </div>
+
+                        <div>
+                            <label for="moto">Modelo e ano da moto</label>
+                            <input
+                                type="text"
+                                id="moto"
+                                name="moto"
+                                placeholder="Ex.: Honda CG 160 - 2022"
+                                required>
+                        </div>
+
+                        <div class="campo-completo">
+                            <label for="peca">O que você precisa?</label>
+                            <input
+                                type="text"
+                                id="peca"
+                                name="peca"
+                                placeholder="Ex.: Pneu, capacete, óleo..."
+                                required>
+                        </div>
+
+                        <div class="campo-completo">
+                            <label for="mensagem">Mensagem adicional</label>
+                            <textarea
+                                id="mensagem"
+                                name="mensagem"
+                                placeholder="Conte mais detalhes sobre sua solicitação..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <label class="confirmacao">
+                        <input type="checkbox" name="confirmacao" required>
+                        Confirmo que os dados informados estão corretos.
+                    </label>
+
+                    <button type="submit">Solicitar orçamento</button>
+
+                </form>
+
+                <p id="status-rascunho" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ E CONTATO -->
+    <footer class="rodape" id="contato">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-marca">
+                <h2>VANDANA <span>MOTO PEÇAS</span></h2>
+
+                <p>
+                    Mais de duas décadas de história,
+                    confiança e parceria.
+                </p>
+            </div>
+
+            <div class="rodape-links">
+                <h3>Navegação</h3>
+
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#marcas">Marcas parceiras</a>
+                <a href="#orcamento">Faça seu orçamento</a>
+            </div>
+
+            <div class="rodape-contato">
+                <h3>Entre em contato</h3>
+
+                <p>☎ Telefone:
+                    <a href="tel:+555438617400">(54) 3861-7400</a>
+                </p>
+
+                <p>☏ WhatsApp:
+                    <a href="https://wa.me/5554996903070"
+                        target="_blank" rel="noopener noreferrer">
+                        (54) 99690-3070
+                    </a>
+                </p>
+
+                <p>✉ E-mail:
+                    <a href="mailto:email@vandana.com.br">
+                        email@vandana.com.br
+                    </a>
+                </p>
+
+                <h3>Redes sociais</h3>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+
+            <div class="rodape-horario">
+                <h3>Horário de atendimento</h3>
+
+                <p>Segunda a sexta</p>
+                <p>08:10 às 11:55 | 13:30 às 18:10</p>
+
+                <p>Sábado</p>
+                <p>08:10 às 11:55</p>
+
+                <h3>Endereço</h3>
+
+                <address>
+                    Centro<br>
+                    Erechim - RS<br>
+                    Brasil
+                </address>
+
+                <iframe
+                    src="https://www.google.com/maps?q=Vandana+Moto+Pe%C3%A7as,+Erechim,+RS&output=embed"
+                    loading="lazy"
+                    title="Mapa de localização da Vandana Moto Peças">
+                </iframe>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Vandana+Moto+Pe%C3%A7as,+Erechim,+RS"
+                    target="_blank" rel="noopener noreferrer">
+                    Ver no Google Maps
+                </a>
+            </div>
+
         </div>
 
-        <div class="rodape-links">
-            <h3>Navegação</h3>
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre nós</a>
-            <a href="#contato">Contato</a>
-            <a href="#orcamento">Faça seu orçamento</a>
+        <div class="rodape-final">
+            <p>© 2026 Vandana Moto Peças. Todos os direitos reservados.</p>
         </div>
 
-    </div>
-
-    <div class="rodape-final">
-        <p>© 2026 Vandana Moto Peças.</p>
-    </div>
-</footer>
-    <!-- Biblioteca Swiper -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
-    <!-- Seu JavaScript -->
-    <script src="script.js"></script>
+    </footer>
 
 </body>
-
 </html>
