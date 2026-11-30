@@ -11,7 +11,10 @@
     <meta name="theme-color" content="#111111">
 
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="style.css">
 
     <title>Vandana Moto Peças | Erechim - RS</title>
 </head>
@@ -91,65 +94,77 @@
 
         </section>
 
-        <!-- MARCAS PARCEIRAS -->
-        <section id="marcas">
+        
 
-            <h2>Marcas parceiras</h2>
+<!-- MARCAS PARCEIRAS -->
+<section id="marcas">
 
-            <div class="carrossel-marcas">
+    <h2>Marcas parceiras</h2>
 
-                <div class="marca">
-                    <img src="imagens/motul.jpg" alt="Logotipo da Motul">
-                    <p>MOTUL</p>
-                </div>
+    <div class="swiper carrossel-marcas">
 
-                <div class="marca">
-                    <img src="imagens/circuit.jpg" alt="Logotipo da Circuit">
-                    <p>CIRCUIT</p>
-                </div>
+        <div class="swiper-wrapper">
 
-                <div class="marca">
-                    <img src="imagens/wgk.jpg" alt="Logotipo da WGK">
-                    <p>WGK</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/motul.jpg" alt="Logotipo da Motul">
+            <p>MOTUL</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/ls2.jpg" alt="Logotipo da LS2">
-                    <p>LS2</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/circuit.jpg" alt="Logotipo da Circuit">
+            <p>CIRCUIT</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/norisk.jpg" alt="Logotipo da Norisk">
-                    <p>NORISK</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/wgk.jpg" alt="Logotipo da WGK">
+            <p>WGK</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/ims.jpg" alt="Logotipo da IMS">
-                    <p>IMS</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/ls2.jpg" alt="Logotipo da LS2">
+            <p>LS2</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/asx.jpg" alt="Logotipo da ASX">
-                    <p>ASX</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/norisk.jpg" alt="Logotipo da Norisk">
+            <p>NORISK</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/ebf.jpg" alt="Logotipo da EBF">
-                    <p>EBF</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/ims.jpg" alt="Logotipo da IMS">
+            <p>IMS</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/kenda.jpg" alt="Logotipo da Kenda">
-                    <p>KENDA</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/asx.jpg" alt="Logotipo da ASX">
+            <p>ASX</p>
+        </div>
 
-                <div class="marca">
-                    <img src="imagens/borilli.jpg" alt="Logotipo da Borilli">
-                    <p>BORILLI</p>
-                </div>
+        <div class="marca swiper-slide">
+            <img src="imagens/ebf.jpg" alt="Logotipo da EBF">
+            <p>EBF</p>
+        </div>
 
-            </div>
-        </section>
+        <div class="marca swiper-slide">
+            <img src="imagens/kenda.jpg" alt="Logotipo da Kenda">
+            <p>KENDA</p>
+        </div>
+
+        <div class="marca swiper-slide">
+            <img src="imagens/borilli.jpg" alt="Logotipo da Borilli">
+            <p>BORILLI</p>
+        </div>
+
+    </div>
+
+    <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
+
+    </div>
+
+</section>
+
 
         <!-- COMO FUNCIONA -->
         <section id="como-funciona">
@@ -228,6 +243,8 @@
                                 minlength="3"
                                 required>
                         </div>
+//O label identifica o campo, o type tel indica que será informado um telefone e o required faz com que o preenchimento seja obrigatório
+
 
                         <div>
                             <label for="whatsapp">WhatsApp</label>
@@ -381,6 +398,7 @@
         </div>
 
     </footer>
-
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

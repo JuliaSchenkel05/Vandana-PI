@@ -92,3 +92,43 @@ formulario.addEventListener("submit", function(event) {
 
 // RECUPERAR OS DADOS AO ABRIR A PÁGINA
 recuperarRascunho();
+
+
+// INICIALIZAR O CARROSSEL SWIPER
+const swiper = new Swiper(".carrossel-marcas", {
+
+    loop: true,
+
+    slidesPerView: 2,
+
+    spaceBetween: 24,
+
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true
+    },
+
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+    },
+
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+    },
+
+    // Ajustes para diferentes tamanhos de tela
+    breakpoints: {
+        600: {
+            slidesPerView: 3
+        },
+
+        900: {
+            slidesPerView: 5
+        }
+    }
+
+});
+
