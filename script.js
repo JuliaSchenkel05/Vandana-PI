@@ -10,11 +10,12 @@ const chave = "rascunhoOrcamentoVandana";
 function salvarRascunho() {
 
     const dados = {};
-
+// querySelectorAll seleciona todos os campos que possuem o atributo name
     const campos = formulario.querySelectorAll(
         "input[name], textarea[name], select[name]"
     );
 
+// forEach percorre cada campo do formulário.
     campos.forEach(campo => {
 
         if (campo.type === "checkbox") {
@@ -24,7 +25,7 @@ function salvarRascunho() {
         }
 
     });
-
+// JSON.stringify transforma o objeto em texto para armazenar.
     localStorage.setItem(chave, JSON.stringify(dados));
 
     statusRascunho.textContent =
@@ -38,6 +39,8 @@ function recuperarRascunho() {
 
     if (!dadosSalvos) return;
 
+    // try tenta executar a recuperação dos dados.
+    // catch trata possíveis erros durante esse processo.
     try {
 
         const dados = JSON.parse(dadosSalvos);
