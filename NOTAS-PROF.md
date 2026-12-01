@@ -65,3 +65,32 @@
 - Header deveria ser absolute ou sticky?
 
 - Nas media query você usou alguns breakpoints bem parecidos (600px e 768px), tenta definir um único breakpoint ou se quiser múltiplos coloca um padrão (por exemplo mobile, tablet e desktop).
+
+
+
+# JAVASCRIPT
+
+### PONTOS POSITIVOS
+
+- Uso de template literals
+- Uso de libs
+- Uso de storage
+- Bom uso de eventos de listeners
+
+### SUGESTÕES DE MELHORIAS
+
+- Não usou operador ternário, nullish coalescing nem optional chaining
+
+- Não usou arrays nem valores de .map, filter e similares
+
+- Procura tentar exibir algo com valores ou datas para formatação.
+
+- Poderia usar mais validação de formulário ao alterar valor nos campos por exemplo.
+
+- Revisar pattern usados, alguns permitem valores inconsistentes (telefone por exemplo).
+
+- O rascunho do formulário poderia ser salvo a cada campo alterado por exemplo, ao invés de a cada tecla digitada. Isso ainda funcionaria bem na experiência do usuário e não executaria demais sem necessidade.
+
+- O formulário ainda não envia a solicitação a lugar nenhum, poderia enviar a uma API de testes ou similar.
+
+- Vale incrementar o projeto para ter mais conteúdo e códigos. Poderia incluir mais uma página ou mais dados para o projeto, pois está bem pequeno e simples ainda.
