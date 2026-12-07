@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 
 
-/*facilita a manutenção e permite alterar uma cor em vários lugares sem precisar procurar cada ocorrência.
+/*facilita a manutenção e permite alterar uma cor em vários lugares sem precisar procurar cada ocorrência.*/
 /* VARIÁVEIS */
 :root {
     --vermelho: #c00000;
@@ -567,15 +567,6 @@ nav {
         height: 10rem;
     }
 
-    .marca {
-        min-width: 7.5rem;
-    }
-
-    .marca img {
-        width: 7.5rem;
-        height: 7.5rem;
-    }
-
     .etapas-container {
         grid-template-columns: 1fr;
     }
@@ -608,7 +599,7 @@ nav {
     }
 }
 
-/*Utilizei media queries para adaptar o layout a telas menores. No celular, os campos do formulário e as informações do rodapé passam a ficar organizados em uma única coluna
+/*Utilizei media queries para adaptar o layout a telas menores. No celular, os campos do formulário e as informações do rodapé passam a ficar organizados em uma única coluna*/
 
 /* AJUSTES PARA CELULARES */
 @media (max-width: 600px) {
