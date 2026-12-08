@@ -196,6 +196,8 @@ nav {
 /* CARROSSEL SWIPER */
 .carrossel-marcas {
     width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
     padding: 1rem 2rem 3rem;
 }
 
@@ -645,4 +647,232 @@ nav {
         line-height: 1.6;
     }
 
+}
+
+
+
+/* ÁREA DO VENDEDOR - LOGIN */
+
+.login-vendedor {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: #111;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 440px;
+    padding: 2.5rem;
+    background: #181818;
+    border: 1px solid #292929;
+    border-top: 3px solid var(--vermelho);
+    border-radius: 0.8rem;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: var(--branco);
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.login-container h1 span {
+    color: var(--vermelho);
+}
+
+.login-container h2 {
+    color: var(--vermelho);
+    margin-bottom: 0.7rem;
+}
+
+.login-container p {
+    color: var(--cinza);
+    font-size: 0.95rem;
+    margin-bottom: 1.8rem;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    text-align: left;
+}
+
+.login-container form div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.login-container label {
+    color: var(--branco);
+    font-size: 0.9rem;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 0.9rem;
+    background: #111;
+    color: var(--branco);
+    border: 1px solid #383838;
+    border-radius: 0.4rem;
+    font: inherit;
+    transition: var(--transicao);
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: var(--vermelho);
+}
+
+.login-container button {
+    padding: 0.9rem;
+    background: var(--vermelho);
+    color: var(--branco);
+    border: none;
+    border-radius: 0.4rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transicao);
+}
+
+.login-container button:hover {
+    background: var(--vermelho-escuro);
+}
+
+.login-container > a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--cinza);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transicao);
+}
+
+.login-container > a:hover {
+    color: var(--vermelho);
+}
+
+
+
+
+/* PAINEL DO VENDEDOR */
+
+.painel-vendedor {
+    min-height: 100vh;
+    background: #111;
+}
+
+.painel-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: #181818;
+    border-bottom: 2px solid var(--vermelho);
+}
+
+.painel-topo h1 {
+    color: var(--branco);
+    font-size: 1.7rem;
+}
+
+.painel-topo h1 span {
+    color: var(--vermelho);
+}
+
+.painel-topo p {
+    color: var(--cinza);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.painel-topo > a {
+    background: var(--vermelho);
+    color: var(--branco);
+    padding: 0.75rem 1.4rem;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    font-weight: 700;
+    transition: var(--transicao);
+}
+
+.painel-topo > a:hover {
+    background: var(--vermelho-escuro);
+}
+
+.painel-conteudo {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 2.5rem 0;
+}
+
+.painel-conteudo h2 {
+    color: var(--vermelho);
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.resumo-orcamentos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+}
+
+.card-resumo {
+    background: #181818;
+    border: 1px solid #292929;
+    border-left: 3px solid var(--vermelho);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    transition: var(--transicao);
+}
+
+.card-resumo h3 {
+    color: var(--cinza);
+    font-size: 0.95rem;
+}
+
+.card-resumo p {
+    color: var(--vermelho);
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0.5rem 0 0;
+}
+
+.lista-orcamentos {
+    margin-top: 2.5rem;
+    padding: 1.8rem;
+    background: #181818;
+    border: 1px solid #292929;
+    border-radius: 0.5rem;
+}
+
+.lista-orcamentos p {
+    color: var(--cinza);
+}
+
+@media (max-width: 700px) {
+    .resumo-orcamentos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .painel-topo {
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 400px) {
+    .resumo-orcamentos {
+        grid-template-columns: 1fr;
+    }
+
+    .login-container {
+        padding: 1.5rem;
+    }
 }
